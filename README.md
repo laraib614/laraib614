@@ -1,37 +1,161 @@
-## 👋 About Me
+<div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=soft&amp;color=0:0B1120,50:111827,100:0B1120&amp;height=135&amp;text=Muhammad%20Laraib%20Jamal&amp;fontSize=36&amp;fontColor=F1F5F9&amp;fontAlignY=43&amp;desc=B.E.%20Information%20Science%20and%20Engineering%20%C2%B7%20NIE%20Mysuru&amp;descSize=15&amp;descAlignY=71&amp;animation=fadeIn"
+    alt="Muhammad Laraib Jamal — B.E. Information Science and Engineering, NIE Mysuru"
+  />
+  <br />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=2600&amp;pause=1300&amp;color=7DD3FC&amp;background=0D1117&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=42&amp;lines=Full-Stack+Developer;AI%2FML+Enthusiast;Software+Engineering+Student;Building+Practical+Applications;Exploring+Generative+AI"
+    alt="Animated introduction rotating through Full-Stack Developer, AI/ML Enthusiast, Software Engineering Student, Building Practical Applications, and Exploring Generative AI"
+  />
+</div>
 
-Engineering student at **The National Institute of Engineering, Mysuru** (Information Science & Engineering, 2024–2028).
+---
 
-I build projects to learn and improve my skills through practical experience. I'm interested in **Full-Stack Development, Gen-AI, and building real-world software applications.**
+## About Me
 
-Currently, I'm working on **MVC**, an ongoing project focused on developing practical software solutions and gaining hands-on experience in software development.
+I am an Information Science & Engineering student at **The National Institute of Engineering, Mysuru**. I enjoy developing practical software applications and exploring the intersection of **Full-Stack Development** and **Artificial Intelligence**.
 
-I've completed projects such as **[Smart Trading Strategy Backtester](https://smart-trading-strategy-backtester-a.vercel.app)**, a web application for backtesting and analyzing trading strategies using historical market data.
+I learn best through hands-on projects — experimenting with technologies across the stack and understanding how software systems work behind the scenes. Currently, I am focused on improving my development skills, strengthening my backend knowledge, and exploring AI/ML and Generative AI applications.
 
-My focus right now is strengthening **Data Structures & Algorithms**, improving Full-Stack Development skills, learning backend architecture, and building projects that provide real-world experience.
+---
 
-More about me and my work at my portfolio.
+## Focus & Interests
 
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Current Focus</h4>
+      <ul>
+        <li>Building end-to-end full-stack applications</li>
+        <li>Deepening backend architecture fundamentals</li>
+        <li>Exploring applied AI/ML and Generative AI</li>
+        <li>Gaining practical engineering experience through projects</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Technical Interests</h4>
+      <ul>
+        <li>Full-Stack Development</li>
+        <li>Artificial Intelligence and Machine Learning</li>
+        <li>Generative AI</li>
+        <li>Backend Development</li>
+        <li>Software Engineering</li>
+        <li>Building practical, real-world applications</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-## 💻 Tech Stack
+---
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,c,py,html,css,react,nextjs,tailwind,vite,nodejs,express,fastapi,flask,tensorflow,sklearn,mysql,mongodb,postgres,sqlite,supabase,redis,firebase,aws,cloudflare,vercel,docker,kubernetes,git,github,postman&perline=9" />
-</p>
+## Tech Stack
+
+<div align="center">
+  <img
+    src="https://skillicons.dev/icons?i=java,js,ts,c,py,tensorflow,sklearn,nextjs,react,tailwind,vite,html,css,nodejs,express,fastapi,flask,mysql,mongodb,postgres,sqlite,supabase,redis,firebase,aws,cloudflare,vercel,docker,kubernetes,git,github,postman&amp;perline=8&amp;theme=dark"
+    alt="Technology stack icons for Java, JavaScript, TypeScript, C, Python, TensorFlow, Scikit-Learn, Next.js, React, Tailwind CSS, Vite, HTML5, CSS3, Node.js, Express.js, FastAPI, Flask, MySQL, MongoDB, PostgreSQL, SQLite, Supabase, Redis, Firebase, AWS, Cloudflare, Vercel, Docker, Kubernetes, Git, GitHub, and Postman"
+  />
+  <br /><br />
+  <img src="https://img.shields.io/badge/NumPy-161B22?style=flat-square&amp;logo=numpy&amp;logoColor=4DABCF" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-161B22?style=flat-square&amp;logo=pandas&amp;logoColor=E2E8F0" alt="Pandas" />
+  <img src="https://custom-icon-badges.demolab.com/badge/Matplotlib-161B22?style=flat-square&amp;logo=matplotlib&amp;logoColor=71D291" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Plotly-161B22?style=flat-square&amp;logo=plotly&amp;logoColor=636EFA" alt="Plotly" />
+  <img src="https://img.shields.io/badge/REST%20APIs-161B22?style=flat-square" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/WebSockets-161B22?style=flat-square" alt="WebSockets" />
+  <br />
+  <img src="https://img.shields.io/badge/JWT-161B22?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=D63AFF" alt="JWT" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-161B22?style=flat-square&amp;logo=sqlalchemy&amp;logoColor=EF4444" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Render-161B22?style=flat-square&amp;logo=render&amp;logoColor=46E3B7" alt="Render" />
+  <img src="https://img.shields.io/badge/Railway-161B22?style=flat-square&amp;logo=railway&amp;logoColor=F0F6FC" alt="Railway" />
+  <img src="https://img.shields.io/badge/XAMPP-161B22?style=flat-square&amp;logo=xampp&amp;logoColor=FB7A24" alt="XAMPP" />
+</div>
+
+<br />
 
 | Category | Technologies |
-|:---|:---|
-| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
-| **AI, ML & Data Science** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white) |
-| **Frontend Development** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
-| **Backend & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat&logo=fastapi&logoColor=white) ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white) |
-| **Databases & Cache** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black) |
-| **Cloud & Deployment** | ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazonaws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black) ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat&logo=railway&logoColor=white) |
-| **DevOps & Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat&logo=xampp&logoColor=white) |
+| :--- | :--- |
+| **Languages** | `Java` · `JavaScript` · `TypeScript` · `C` · `Python` |
+| **AI, ML & Data Science** | `TensorFlow` · `Scikit-Learn` · `NumPy` · `Pandas` · `Matplotlib` · `Plotly` |
+| **Frontend Development** | `Next.js` · `React` · `Tailwind CSS` · `Vite` · `HTML5` · `CSS3` |
+| **Backend & APIs** | `Node.js` · `Express.js` · `FastAPI` · `Flask` · `REST APIs` · `WebSockets` · `JWT` · `SQLAlchemy` |
+| **Databases & Cache** | `MySQL` · `MongoDB` · `PostgreSQL` · `SQLite` · `Supabase` · `Redis` · `Firebase` |
+| **Cloud & Deployment** | `AWS` · `Cloudflare` · `Vercel` · `Render` · `Railway` |
+| **DevOps & Tools** | `Docker` · `Kubernetes` · `Git` · `GitHub` · `Postman` · `XAMPP` |
 
+---
 
-# 📊 GitHub Stats:
+## Featured Projects
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=laraib614&theme=dark&hide_border=true&timezone=Asia%2FKolkata&disable_animations=true)
+<table width="100%">
+  <tr>
+    <td>
+      <h3><a href="https://smart-trading-strategy-backtester-a.vercel.app/">Smart Trading Strategy Backtester &amp; Performance Analyzer</a></h3>
+      <p><sub>Historical Market Data &amp; NIFTY 50 Strategy Evaluation Platform</sub></p>
+      <p>
+        A web-based trading strategy backtesting and performance analysis platform built for historical market data and NIFTY 50.
+      </p>
+      <ul>
+        <li>Explore trading strategies against historical market data</li>
+        <li>Run historical backtests to evaluate strategy behavior</li>
+        <li>Analyze performance and compare results across strategies</li>
+      </ul>
+      <p>
+        <strong>Technologies:</strong>
+        <code>React</code> · <code>Vite</code> · <code>Tailwind CSS</code> · <code>Recharts</code> · <code>Python</code> · <code>FastAPI</code> · <code>SQLAlchemy</code> · <code>PostgreSQL</code> · <code>Pandas</code> · <code>NumPy</code> · <code>Scikit-Learn</code>
+      </p>
+      <p>
+        <a href="https://smart-trading-strategy-backtester-a.vercel.app/">
+          <img src="https://img.shields.io/badge/Live%20Demo-Open%20App-1F6FEB?style=for-the-badge&amp;labelColor=161B22" alt="Live Demo — Smart Trading Strategy Backtester and Performance Analyzer" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
+<table width="100%">
+  <tr>
+    <td>
+      <h3><a href="https://mvc-project-demo.vercel.app/">MVC</a></h3>
+      <p><sub>Developer Community Platform · Developers Helping Developers</sub></p>
+      <p>
+        A practical, community-oriented software project built around the idea of developers helping developers.
+      </p>
+      <ul>
+        <li>Share technical problems in a dedicated developer space</li>
+        <li>Interact with peers and seek practical solutions</li>
+        <li>Contribute to a collaborative developer community</li>
+      </ul>
+      <p>
+        <a href="https://mvc-project-demo.vercel.app/">
+          <img src="https://img.shields.io/badge/Live%20Demo-Open%20App-1F6FEB?style=for-the-badge&amp;labelColor=161B22" alt="Live Demo — MVC" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
+---
+
+## Education
+
+| Institution | Program | Period |
+| :--- | :--- | :--- |
+| **The National Institute of Engineering, Mysuru**<br /><sub>Karnataka, India</sub> | B.E. in Information Science & Engineering | `2024–2028` |
+
+---
+
+## Connect
+
+<div align="center">
+  <p>Always open to connecting with fellow developers, discussing software engineering and AI, or collaborating on practical projects.</p>
+  <p>
+    <a href="https://github.com/laraib614"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=F0F6FC" alt="GitHub — laraib614" /></a>
+    &nbsp;
+    <a href="https://linkedin.com/in/muhammad-laraib-jamal/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-161B22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=60A5FA" alt="LinkedIn — Muhammad Laraib Jamal" /></a>
+    &nbsp;
+    <a href="https://www.instagram.com/laraib_up70/"><img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&amp;logo=instagram&amp;logoColor=F472B6" alt="Instagram — laraib_up70" /></a>
+    &nbsp;
+    <a href="mailto:mdlaraib3172@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=F87171" alt="Email — mdlaraib3172@gmail.com" /></a>
+  </p>
+</div>
