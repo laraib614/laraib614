@@ -1,11 +1,11 @@
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=soft&amp;color=0:0B1220,50:111827,100:1A1633&amp;height=115&amp;text=Muhammad%20Laraib%20Jamal&amp;fontSize=38&amp;fontColor=7DD3FC&amp;fontAlignY=53&amp;animation=fadeIn"
+    src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&amp;weight=700&amp;size=40&amp;duration=4800&amp;pause=2200&amp;color=7DD3FC&amp;background=0B1220&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=95&amp;lines=Muhammad+Laraib+Jamal"
     alt="Muhammad Laraib Jamal"
   />
   <br />
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=2600&amp;pause=1200&amp;color=CBD5E1&amp;background=0D1117&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=36&amp;lines=Full-Stack+Developer;AI%2FML+Enthusiast;Software+Engineering+Student;Building+Practical+Applications;Exploring+Generative+AI"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=4500&amp;pause=1800&amp;color=CBD5E1&amp;background=0D1117&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=36&amp;lines=Full-Stack+Developer;AI%2FML+Enthusiast;Software+Engineering+Student;Building+Practical+Applications;Exploring+Generative+AI"
     alt="Full-Stack Developer | AI/ML Enthusiast | Software Engineering Student | Building Practical Applications | Exploring Generative AI"
   />
 
@@ -14,9 +14,9 @@
   </p>
 
   <p>
-    <samp>
+    <em>
       I'm an Information Science &amp; Engineering student at The National Institute of Engineering, Mysuru, interested in building practical software applications at the intersection of Full-Stack Development and Artificial Intelligence. I learn best through hands-on projects — experimenting across the stack, understanding how systems work behind the scenes, and currently focusing on full-stack development, backend architecture, AI/ML, and Generative AI.
-    </samp>
+    </em>
   </p>
 
   <p>
@@ -29,7 +29,7 @@
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 <div align="center">
   <img
@@ -80,7 +80,7 @@
       <img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express.js" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
       <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&amp;logo=flask&amp;logoColor=white" alt="Flask" />
-      <img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&amp;logo=openapiinitiative&amp;logoColor=white" alt="REST APIs" />
+      <img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&amp;logo=swagger&amp;logoColor=white" alt="REST APIs" />
       <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square" alt="WebSockets" />
       <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=white" alt="JWT" />
       <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&amp;logo=sqlalchemy&amp;logoColor=white" alt="SQLAlchemy" />
@@ -123,20 +123,17 @@
 
 ---
 
-## 🚀 Key Projects
+## Key Projects
 
-- **[Smart Trading Strategy Backtester & Performance Analyzer](https://smart-trading-strategy-backtester-a.vercel.app/)** *(React, Vite, Tailwind CSS, Recharts, Python, FastAPI, SQLAlchemy, PostgreSQL, Pandas, NumPy, Scikit-Learn)*<br />
-  <samp>Web-based trading strategy backtesting and performance analysis platform focused on historical market data and NIFTY 50, enabling users to explore trading strategies, run historical backtests, analyze performance, and compare strategy results.</samp>
+- **[Smart Trading Strategy Backtester & Performance Analyzer](https://smart-trading-strategy-backtester-a.vercel.app/)** (React, Vite, Tailwind CSS, Recharts, Python, FastAPI, SQLAlchemy, PostgreSQL, Pandas, NumPy, Scikit-Learn)<br />
+  <em>Web-based trading strategy backtesting and performance analysis platform focused on historical market data and NIFTY 50, enabling users to explore trading strategies, run historical backtests, analyze performance, and compare strategy results.</em>
 
 - **[MVC](https://mvc-project-demo.vercel.app/)**<br />
-  <samp>Community-oriented software platform built around developers helping developers — a collaborative space where developers can share technical problems, interact with peers, seek solutions, and contribute to the community.</samp>
+  <em>Community-oriented software platform built around developers helping developers — a collaborative space where developers can share technical problems, interact with peers, seek solutions, and contribute to the community.</em>
 
 ---
 
 <div align="center">
-  <sub>
-    <b>The National Institute of Engineering, Mysuru</b> · B.E. in Information Science &amp; Engineering (2024–2028) · Karnataka, India
-    <br />
-    Open to connecting &amp; collaborating on practical projects · <a href="mailto:mdlaraib3172@gmail.com">mdlaraib3172@gmail.com</a>
-  </sub>
+  <strong>The National Institute of Engineering, Mysuru</strong> · B.E. in Information Science &amp; Engineering (2024–2028) · Karnataka, India<br />
+  <em>Open to connecting &amp; collaborating on practical projects</em> · <a href="mailto:mdlaraib3172@gmail.com">mdlaraib3172@gmail.com</a>
 </div>
