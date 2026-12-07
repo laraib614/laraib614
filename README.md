@@ -10,23 +10,22 @@
   />
 
   <p>
-    <strong>B.E. Information Science &amp; Engineering @ NIE Mysuru · 2024–2028</strong><br />
-    <em>Building practical full-stack applications and exploring AI/ML, Generative AI, and backend architecture.</em>
+    <strong>B.E. Information Science &amp; Engineering @ NIE Mysuru · 2024–2028</strong>
   </p>
 
   <p>
-    <a href="https://linkedin.com/in/muhammad-laraib-jamal/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+    <samp>
+      I'm an Information Science &amp; Engineering student at The National Institute of Engineering, Mysuru, interested in building practical software applications at the intersection of Full-Stack Development and Artificial Intelligence. I learn best through hands-on projects — experimenting across the stack, understanding how systems work behind the scenes, and currently focusing on full-stack development, backend architecture, AI/ML, and Generative AI.
+    </samp>
+  </p>
+
+  <p>
+    <a href="https://linkedin.com/in/muhammad-laraib-jamal/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin-white&amp;logoColor=white" alt="LinkedIn" /></a>
     <a href="https://github.com/laraib614"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
     <a href="https://www.instagram.com/laraib_up70/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
     <a href="mailto:mdlaraib3172@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
   </p>
 </div>
-
----
-
-## 👨‍💻 About Me
-
-I'm an Information Science & Engineering student at **The National Institute of Engineering, Mysuru**, interested in building practical software applications at the intersection of **Full-Stack Development** and **Artificial Intelligence**. I learn best through hands-on projects — experimenting with technologies across the stack and understanding how software systems work behind the scenes. Currently, I'm focused on strengthening my full-stack and backend skills while exploring AI/ML and Generative AI.
 
 ---
 
@@ -41,25 +40,96 @@ I'm an Information Science & Engineering student at **The National Institute of 
 
 <br />
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| **AI, ML & Data Science** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://custom-icon-badges.demolab.com/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) |
-| **Frontend Development** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
-| **Backend & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square&logo=openapiinitiative&logoColor=white) ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) |
-| **Databases & Cache** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
-| **Cloud & Deployment** | ![AWS](https://custom-icon-badges.demolab.com/badge/AWS-FF9900?style=flat-square&logo=aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white) |
-| **DevOps & Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white) |
+<table>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&amp;logo=c&amp;logoColor=black" alt="C" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>AI, ML &amp; Data Science</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&amp;logo=tensorflow&amp;logoColor=white" alt="TensorFlow" />
+      <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="Scikit-Learn" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
+      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
+      <img src="https://custom-icon-badges.demolab.com/badge/Matplotlib-11557C?style=flat-square&amp;logo=matplotlib&amp;logoColor=white" alt="Matplotlib" />
+      <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&amp;logo=plotly&amp;logoColor=white" alt="Plotly" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Frontend Development</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite" />
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS3" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend &amp; APIs</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express.js" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&amp;logo=flask&amp;logoColor=white" alt="Flask" />
+      <img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&amp;logo=openapiinitiative&amp;logoColor=white" alt="REST APIs" />
+      <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square" alt="WebSockets" />
+      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=white" alt="JWT" />
+      <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&amp;logo=sqlalchemy&amp;logoColor=white" alt="SQLAlchemy" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Databases &amp; Cache</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" />
+      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&amp;logo=supabase&amp;logoColor=white" alt="Supabase" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&amp;logo=redis&amp;logoColor=white" alt="Redis" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&amp;logo=firebase&amp;logoColor=black" alt="Firebase" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Cloud &amp; Deployment</strong></td>
+    <td>
+      <img src="https://custom-icon-badges.demolab.com/badge/AWS-FF9900?style=flat-square&amp;logo=aws&amp;logoColor=white" alt="AWS" />
+      <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare" />
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
+      <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&amp;logo=render&amp;logoColor=black" alt="Render" />
+      <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&amp;logo=railway&amp;logoColor=white" alt="Railway" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>DevOps &amp; Tools</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&amp;logo=postman&amp;logoColor=white" alt="Postman" />
+      <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&amp;logo=xampp&amp;logoColor=white" alt="XAMPP" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🚀 Key Projects
 
-- **[Smart Trading Strategy Backtester & Performance Analyzer](https://smart-trading-strategy-backtester-a.vercel.app/)** *(React, Vite, Tailwind CSS, Recharts, Python, FastAPI, SQLAlchemy, PostgreSQL, Pandas, NumPy, Scikit-Learn)* · **[Live Demo](https://smart-trading-strategy-backtester-a.vercel.app/)**<br />
-  Web-based trading strategy backtesting and performance analysis platform focused on historical market data and NIFTY 50, enabling users to explore trading strategies, run historical backtests, analyze performance, and compare strategy results.
+- **[Smart Trading Strategy Backtester & Performance Analyzer](https://smart-trading-strategy-backtester-a.vercel.app/)** *(React, Vite, Tailwind CSS, Recharts, Python, FastAPI, SQLAlchemy, PostgreSQL, Pandas, NumPy, Scikit-Learn)*<br />
+  <samp>Web-based trading strategy backtesting and performance analysis platform focused on historical market data and NIFTY 50, enabling users to explore trading strategies, run historical backtests, analyze performance, and compare strategy results.</samp>
 
-- **[MVC](https://mvc-project-demo.vercel.app/)** · **[Live Demo](https://mvc-project-demo.vercel.app/)**<br />
-  Community-oriented software platform built around developers helping developers — a collaborative space where developers can share technical problems, interact with peers, seek solutions, and contribute to the community.
+- **[MVC](https://mvc-project-demo.vercel.app/)**<br />
+  <samp>Community-oriented software platform built around developers helping developers — a collaborative space where developers can share technical problems, interact with peers, seek solutions, and contribute to the community.</samp>
 
 ---
 
