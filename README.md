@@ -1,12 +1,12 @@
 <div align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&amp;weight=700&amp;size=40&amp;duration=4800&amp;pause=2200&amp;color=7DD3FC&amp;background=0B1220&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=95&amp;lines=Muhammad+Laraib+Jamal"
+    src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&amp;weight=700&amp;size=40&amp;duration=7000&amp;pause=2000&amp;color=7DD3FC&amp;background=0B1220&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=95&amp;lines=Muhammad+Laraib+Jamal"
     alt="Muhammad Laraib Jamal"
   />
   <br />
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=4500&amp;pause=1800&amp;color=CBD5E1&amp;background=0D1117&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=36&amp;lines=Full-Stack+Developer;AI%2FML+Enthusiast;Software+Engineering+Student;Building+Practical+Applications;Exploring+Generative+AI"
-    alt="Full-Stack Developer | AI/ML Enthusiast | Software Engineering Student | Building Practical Applications | Exploring Generative AI"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=6500&amp;pause=1800&amp;color=CBD5E1&amp;background=0D1117&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=36&amp;lines=Full-Stack+Developer;AI%2FML+Enthusiast"
+    alt="Full-Stack Developer | AI/ML Enthusiast"
   />
 
   <p>
@@ -15,7 +15,7 @@
 
   <p>
     <em>
-      I'm an Information Science &amp; Engineering student at The National Institute of Engineering, Mysuru, interested in building practical software applications at the intersection of Full-Stack Development and Artificial Intelligence. I learn best through hands-on projects — experimenting across the stack, understanding how systems work behind the scenes, and currently focusing on full-stack development, backend architecture, AI/ML, and Generative AI.
+      I'm an Information Science &amp; Engineering student at The National Institute of Engineering, Mysuru, interested in building practical software applications that combine Full-Stack Development and Artificial Intelligence. I learn best through hands-on projects — experimenting across the stack, understanding how systems work behind the scenes, and currently focusing on full-stack development, backend architecture, AI/ML, and Generative AI.
     </em>
   </p>
 
