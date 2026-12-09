@@ -20,6 +20,7 @@
   </p>
 
   <p>
+    <a href="https://laraib3172.vercel.app/"><img src="https://custom-icon-badges.demolab.com/badge/Portfolio-0D9488?style=flat-square&amp;logo=globe&amp;logoColor=white" alt="Portfolio" /></a>
     <a href="https://linkedin.com/in/muhammad-laraib-jamal/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin-white&amp;logoColor=white" alt="LinkedIn" /></a>
     <a href="https://github.com/laraib614"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
     <a href="https://www.instagram.com/laraib_up70/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
